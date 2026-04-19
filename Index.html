@@ -3,210 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FF MOD MENU V1.0 - VIP EXCLUSIVE</title>
+    <title>SEVER PROXY VIP</title>
     <style>
         body {
-            background-color: #0a0a0a;
-            color: #00ff41;
-            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 0;
             display: flex;
             justify-content: center;
             align-items: center;
-            height: 100vh;
-            margin: 0;
-            overflow: hidden;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
         }
 
-        .menu-container {
-            width: 300px;
-            background: rgba(20, 20, 20, 0.9);
-            border: 2px solid #ff0000;
-            border-radius: 10px;
-            box-shadow: 0 0 20px #ff0000;
-            padding: 20px;
-            position: relative;
-        }
-
-        .header {
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            width: 350px;
             text-align: center;
-            border-bottom: 1px solid #ff0000;
-            margin-bottom: 15px;
-            padding-bottom: 10px;
         }
 
-        .header h1 {
-            font-size: 18px;
-            margin: 0;
-            color: #ff0000;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
+        h2 { margin-bottom: 25px; color: #00d4ff; text-transform: uppercase; letter-spacing: 2px; }
 
-        .option {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 15px;
-            padding: 5px;
-            border-radius: 5px;
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            color: white;
+            box-sizing: border-box;
+            outline: none;
             transition: 0.3s;
         }
 
-        .option:hover {
-            background: rgba(255, 0, 0, 0.1);
-        }
+        input:focus { border-color: #00d4ff; background: rgba(255, 255, 255, 0.1); }
 
-        .label {
-            font-size: 14px;
-            font-weight: bold;
-        }
-
-        /* Nút Switch giả */
-        .switch {
-            position: relative;
-            display: inline-block;
-            width: 40px;
-            height: 20px;
-        }
-
-        .switch input {
-            opacity: 0;
-            width: 0;
-            height: 0;
-        }
-
-        .slider {
-            position: absolute;
-            cursor: pointer;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background-color: #333;
-            transition: .4s;
-            border-radius: 20px;
-        }
-
-        .slider:before {
-            position: absolute;
-            content: "";
-            height: 14px;
-            width: 14px;
-            left: 3px;
-            bottom: 3px;
-            background-color: white;
-            transition: .4s;
-            border-radius: 50%;
-        }
-
-        input:checked + .slider {
-            background-color: #ff0000;
-        }
-
-        input:checked + .slider:before {
-            transform: translateX(20px);
-        }
-
-        .footer {
+        button {
+            width: 100%;
+            padding: 12px;
             margin-top: 20px;
-            text-align: center;
-        }
-
-        .btn-inject {
-            background: #ff0000;
+            background: linear-gradient(90deg, #00d4ff, #090979);
             color: white;
             border: none;
-            padding: 10px 20px;
+            border-radius: 8px;
             font-weight: bold;
             cursor: pointer;
-            width: 100%;
-            border-radius: 5px;
             text-transform: uppercase;
-            box-shadow: 0 0 10px #ff0000;
+            transition: 0.3s;
         }
 
-        .btn-inject:active {
-            transform: scale(0.95);
-        }
-
-        #status {
-            font-size: 12px;
-            margin-top: 10px;
-            color: #aaa;
-            height: 15px;
-        }
+        button:hover { transform: scale(1.05); filter: brightness(1.2); }
     </style>
 </head>
 <body>
 
-<div class="menu-container">
-    <div class="header">
-        <h1>QtuyenFile Menu V1</h1>
-        <small>Status: <span style="color: #00ff41;">online</span></small>
-    </div>
-
-    <div class="option">
-        <span class="label">Aimbot</span>
-        <label class="switch">
-            <input type="checkbox">
-            <span class="slider"></span>
-        </label>
-    </div>
-
-    <div class="option">
-        <span class="label">Headshot</span>
-        <label class="switch">
-            <input type="checkbox">
-            <span class="slider"></span>
-        </label>
-    </div>
-
-    <div class="option">
-        <span class="label">Aimlock</span>
-        <label class="switch">
-            <input type="checkbox">
-            <span class="slider"></span>
-        </label>
-    </div>
-
-    <div class="option">
-        <span class="label">fov 20%</span>
-        <label class="switch">
-            <input type="checkbox">
-            <span class="slider"></span>
-        </label>
-    </div>
-
-    <div class="option">
-        <span class="label">antiban</span>
-        <label class="switch">
-            <input type="checkbox" id="diamond-hack">
-            <span class="slider"></span>
-        </label>
-    </div>
-
-    <div class="footer">
-        <button class="btn-inject" onclick="startTroll()">Inject MOD (Active)</button>
-        <div id="status">Ready to Bypass...</div>
-    </div>
+<div class="container">
+    <h2>SEVER PROXY VIP</h2>
+    <form id="proxyForm">
+        <input type="text" placeholder="Server (vd: proxyvip.3Dunitykeyba1.com)" required>
+        <input type="number" placeholder="Port (vd: 443)" required>
+        
+        <select>
+            <option value="50000">Mệnh giá: 50.000 VNĐ</option>
+        </select>
+        
+        <input type="text" placeholder="Seri thẻ" required>
+        <input type="text" placeholder="Mã thẻ" required>
+        <input type="text" placeholder="Code sever" required>
+        
+        <button type="submit">Xác nhận</button>
+    </form>
 </div>
 
 <script>
-    function startTroll() {
-        const status = document.getElementById('status');
-        status.innerHTML = "Injecting...";
-        status.style.color = "#ffff00";
-        
-        setTimeout(() => {
-            status.innerHTML = "Bypassing Security...";
-        }, 1500);
-
-        setTimeout(() => {
-            status.innerHTML = " successfully!";
-            status.style.color = "#00ff41";
-            alert("Thành Công!");
-        }, 3500);
-    }
+    document.getElementById('proxyForm').addEventListener('submit', function(event) {
+        event.preventDefault();
+        // Thông báo đã được cập nhật
+        alert("Xin lỗi: lượt tạo của người dùng chỉ 2 lần!");
+    });
 </script>
 
 </body>
